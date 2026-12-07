@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T15:44:59",
+  "updated_at": "2026-12-07T06:14:58",
   "source_files": {
-    "sourcing_rank": "reports/sourcing_rank_20261201.xlsx",
-    "product_keywords": "reports/product_keywords_20261201.csv",
+    "sourcing_rank": "reports/sourcing_rank_20261207.xlsx",
+    "product_keywords": "reports/product_keywords_20261207.csv",
     "discovered_keywords": null,
-    "history": "reports/history_20261201.csv"
+    "history": "reports/history_20261207.csv"
   },
   "copied": {
     "latest_sourcing_rank.xlsx": true,
