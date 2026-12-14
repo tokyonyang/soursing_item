@@ -1,433 +1,427 @@
 ﻿recommendation,final_score,source_type,discovery_seed,product_group,product_source,brand,category,keyword,search_volume,prev_search_volume,search_volume_growth_pct,total_products,overseas_products,overseas_ratio,opportunity_raw,avg_top10_price,min_top10_price,risk_flags,risk_penalty,volume_source,shopping_status,sample_titles,sample_malls
-테스트,71.9,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴가방,55940,0,0.0,0,0,0.0,559.4,0,0,,0,searchad:롱샴가방,"fallback_input_after_error:Shopping API error 404: {
+테스트,71.8,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴가방,55090,0,0.0,0,0,0.0,550.9,0,0,,0,searchad:롱샴가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,70.6,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스백팩,37820,0,0.0,0,0,0.0,378.2,0,0,,0,searchad:아크테릭스백팩,"fallback_input_after_error:Shopping API error 404: {
+테스트,70.8,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스백팩,37250,0,0.0,0,0,0.0,372.5,0,0,,0,searchad:아크테릭스백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,69.3,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴르플리아쥬,31440,0,0.0,0,0,0.0,314.4,0,0,,0,searchad:롱샴르플리아쥬,"fallback_input_after_error:Shopping API error 404: {
+테스트,69.5,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴르플리아쥬,30940,0,0.0,0,0,0.0,309.4,0,0,,0,searchad:롱샴르플리아쥬,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,65.3,product_discovered,노스페이스,가방/지갑,searchad_related,노스페이스,가방/지갑,노스페이스백팩,20350,0,0.0,0,0,0.0,203.5,0,0,,0,searchad:노스페이스백팩,"fallback_input_after_error:Shopping API error 404: {
+테스트,65.9,product_discovered,노스페이스,가방/지갑,searchad_related,노스페이스,가방/지갑,노스페이스백팩,19920,0,0.0,0,0,0.0,199.2,0,0,,0,searchad:노스페이스백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,64.0,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스비니,18370,0,0.0,0,0,0.0,183.7,0,0,,0,searchad:아크테릭스비니,"fallback_input_after_error:Shopping API error 404: {
+테스트,64.9,product_discovered,노스페이스,가방/지갑,searchad_related,노스페이스,가방/지갑,노스페이스가방,18710,0,0.0,0,0,0.0,187.1,0,0,,0,searchad:노스페이스가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,63.7,product_discovered,노스페이스,가방/지갑,searchad_related,노스페이스,가방/지갑,노스페이스가방,18160,0,0.0,0,0,0.0,181.6,0,0,,0,searchad:노스페이스가방,"fallback_input_after_error:Shopping API error 404: {
+테스트,64.4,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스비니,18580,0,0.0,0,0,0.0,185.8,0,0,,0,searchad:아크테릭스비니,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,63.6,product_discovered,어그,신발,searchad_related,어그,신발,어그슬리퍼,175600,0,0.0,0,0,0.0,1756.0,0,0,사이즈반품,6,searchad:어그슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+테스트,63.6,product_discovered,어그,신발,searchad_related,어그,신발,어그슬리퍼,155100,0,0.0,0,0,0.0,1551.0,0,0,사이즈반품,6,searchad:어그슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,63.3,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키운동화,143900,0,0.0,0,0,0.0,1439.0,0,0,사이즈반품,6,searchad:나이키운동화,"fallback_input_after_error:Shopping API error 404: {
+테스트,63.3,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키운동화,141300,0,0.0,0,0,0.0,1413.0,0,0,사이즈반품,6,searchad:나이키운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,63.1,product_discovered,찰스앤키스,가방/지갑,searchad_related,찰스앤키스,가방/지갑,찰스앤키스가방,17240,0,0.0,0,0,0.0,172.4,0,0,,0,searchad:찰스앤키스가방,"fallback_input_after_error:Shopping API error 404: {
+테스트,63.2,product_discovered,찰스앤키스,가방/지갑,searchad_related,찰스앤키스,가방/지갑,찰스앤키스가방,16960,0,0.0,0,0,0.0,169.6,0,0,,0,searchad:찰스앤키스가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,63.0,product_discovered,어그,신발,searchad_related,어그,신발,어그부츠,143600,0,0.0,0,0,0.0,1436.0,0,0,사이즈반품,6,searchad:어그부츠,"fallback_input_after_error:Shopping API error 404: {
+테스트,63.0,product_discovered,어그,신발,searchad_related,어그,신발,어그부츠,133600,0,0.0,0,0,0.0,1336.0,0,0,사이즈반품,6,searchad:어그부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,62.7,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스운동화,141300,0,0.0,0,0,0.0,1413.0,0,0,사이즈반품,6,searchad:뉴발란스운동화,"fallback_input_after_error:Shopping API error 404: {
+테스트,62.9,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴미니백,16370,0,0.0,0,0,0.0,163.7,0,0,,0,searchad:롱샴미니백,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,62.7,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴미니백,17140,0,0.0,0,0,0.0,171.4,0,0,,0,searchad:롱샴미니백,"fallback_input_after_error:Shopping API error 404: {
+테스트,62.6,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스운동화,132800,0,0.0,0,0,0.0,1328.0,0,0,사이즈반품,6,searchad:뉴발란스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,62.3,product_discovered,어그,신발,searchad_related,어그,신발,어그타스만,116700,0,0.0,0,0,0.0,1167.0,0,0,사이즈반품,6,searchad:어그타스만,"fallback_input_after_error:Shopping API error 404: {
+테스트,62.3,product_discovered,어그,신발,searchad_related,어그,신발,어그타스만,107500,0,0.0,0,0,0.0,1075.0,0,0,사이즈반품,6,searchad:어그타스만,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,62.1,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스가방,15660,0,0.0,0,0,0.0,156.6,0,0,,0,searchad:아크테릭스가방,"fallback_input_after_error:Shopping API error 404: {
+테스트,62.0,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스운동화,93300,0,0.0,0,0,0.0,933.0,0,0,사이즈반품,6,searchad:아디다스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,62.0,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스운동화,104100,0,0.0,0,0,0.0,1041.0,0,0,사이즈반품,6,searchad:아디다스운동화,"fallback_input_after_error:Shopping API error 404: {
+테스트,62.0,product_discovered,아레나,여성수영복,searchad_related,아레나,여성수영복,아레나여성수영복,25520,0,0.0,0,0,0.0,255.2,0,0,,0,searchad:아레나여성수영복,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.8,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스헬리아드15,15610,0,0.0,0,0,0.0,156.1,0,0,,0,searchad:아크테릭스헬리아드15,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.9,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스가방,15130,0,0.0,0,0,0.0,151.3,0,0,,0,searchad:아크테릭스가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.7,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스운동화,90600,0,0.0,0,0,0.0,906.0,0,0,사이즈반품,6,searchad:스케쳐스운동화,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.6,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스운동화,84800,0,0.0,0,0,0.0,848.0,0,0,사이즈반품,6,searchad:스케쳐스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.5,product_discovered,아레나,여성수영복,searchad_related,아레나,여성수영복,아레나여성수영복,23280,0,0.0,0,0,0.0,232.8,0,0,,0,searchad:아레나여성수영복,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.6,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스헬리아드15,14710,0,0.0,0,0,0.0,147.1,0,0,,0,searchad:아크테릭스헬리아드15,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.4,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤카야노14,81600,0,0.0,0,0,0.0,816.0,0,0,사이즈반품,6,searchad:아식스젤카야노14,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.3,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤카야노14,79800,0,0.0,0,0,0.0,798.0,0,0,사이즈반품,6,searchad:아식스젤카야노14,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.4,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴백팩,15170,0,0.0,0,0,0.0,151.7,0,0,,0,searchad:롱샴백팩,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.2,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴백팩,14230,0,0.0,0,0,0.0,142.3,0,0,,0,searchad:롱샴백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,61.0,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스운동화,66200,0,0.0,0,0,0.0,662.0,0,0,사이즈반품,6,searchad:아식스운동화,"fallback_input_after_error:Shopping API error 404: {
+테스트,61.0,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스운동화,60800,0,0.0,0,0,0.0,608.0,0,0,사이즈반품,6,searchad:아식스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-테스트,60.7,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키에어포스,56800,0,0.0,0,0,0.0,568.0,0,0,사이즈반품,6,searchad:나이키에어포스,"fallback_input_after_error:Shopping API error 404: {
+테스트,60.7,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키에어포스,56050,0,0.0,0,0,0.0,560.5,0,0,사이즈반품,6,searchad:나이키에어포스,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,60.0,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤카야노,51400,0,0.0,0,0,0.0,514.0,0,0,사이즈반품,6,searchad:아식스젤카야노,"fallback_input_after_error:Shopping API error 404: {
+테스트,60.2,product_discovered,COS,가방/지갑,searchad_related,COS,가방/지갑,COS가방,13230,0,0.0,0,0,0.0,132.3,0,0,,0,searchad:COS가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,59.8,product_discovered,COS,가방/지갑,searchad_related,COS,가방/지갑,COS가방,13380,0,0.0,0,0,0.0,133.8,0,0,,0,searchad:COS가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,60.0,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤카야노,47140,0,0.0,0,0,0.0,471.4,0,0,사이즈반품,6,searchad:아식스젤카야노,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,59.7,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스530,48620,0,0.0,0,0,0.0,486.2,0,0,사이즈반품,6,searchad:뉴발란스530,"fallback_input_after_error:Shopping API error 404: {
+관찰,59.7,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스530,45110,0,0.0,0,0,0.0,451.1,0,0,사이즈반품,6,searchad:뉴발란스530,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,59.5,product_discovered,아디다스,패션잡화,searchad_related,아디다스,패션잡화,아디다스가젤,20310,0,0.0,0,0,0.0,203.1,0,0,,0,searchad:아디다스가젤,"fallback_input_after_error:Shopping API error 404: {
+관찰,59.0,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬운동화,37230,0,0.0,0,0,0.0,372.3,0,0,사이즈반품,6,searchad:살로몬운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,59.4,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬운동화,39520,0,0.0,0,0,0.0,395.2,0,0,사이즈반품,6,searchad:살로몬운동화,"fallback_input_after_error:Shopping API error 404: {
+관찰,58.7,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키신발,33330,0,0.0,0,0,0.0,333.3,0,0,사이즈반품,6,searchad:나이키신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,58.7,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스740,33830,0,0.0,0,0,0.0,338.3,0,0,사이즈반품,6,searchad:뉴발란스740,"fallback_input_after_error:Shopping API error 404: {
+관찰,58.3,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스740,32250,0,0.0,0,0,0.0,322.5,0,0,사이즈반품,6,searchad:뉴발란스740,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,58.4,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스1906,32720,0,0.0,0,0,0.0,327.2,0,0,사이즈반품,6,searchad:뉴발란스1906,"fallback_input_after_error:Shopping API error 404: {
+관찰,58.1,product_discovered,아디다스,패션잡화,searchad_related,아디다스,패션잡화,아디다스가젤,17670,0,0.0,0,0,0.0,176.7,0,0,,0,searchad:아디다스가젤,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,58.1,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키신발,32060,0,0.0,0,0,0.0,320.6,0,0,사이즈반품,6,searchad:나이키신발,"fallback_input_after_error:Shopping API error 404: {
+관찰,57.7,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스윈터부츠,29700,0,0.0,0,0,0.0,297.0,0,0,사이즈반품,6,searchad:스케쳐스윈터부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,57.4,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스윈터부츠,31390,0,0.0,0,0,0.0,313.9,0,0,사이즈반품,6,searchad:스케쳐스윈터부츠,"fallback_input_after_error:Shopping API error 404: {
+관찰,57.3,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스1906,29480,0,0.0,0,0,0.0,294.8,0,0,사이즈반품,6,searchad:뉴발란스1906,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,57.2,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스모자,10810,0,0.0,0,0,0.0,108.1,0,0,,0,searchad:아크테릭스모자,"fallback_input_after_error:Shopping API error 404: {
+관찰,57.0,product_discovered,어그,신발,searchad_related,어그,신발,어그타스만2,28180,0,0.0,0,0,0.0,281.8,0,0,사이즈반품,6,searchad:어그타스만2,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,57.1,product_discovered,어그,신발,searchad_related,어그,신발,어그타스만2,29560,0,0.0,0,0,0.0,295.6,0,0,사이즈반품,6,searchad:어그타스만2,"fallback_input_after_error:Shopping API error 404: {
+관찰,56.7,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키슬리퍼,27960,0,0.0,0,0,0.0,279.6,0,0,사이즈반품,6,searchad:나이키슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,56.8,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스993,29420,0,0.0,0,0,0.0,294.2,0,0,사이즈반품,6,searchad:뉴발란스993,"fallback_input_after_error:Shopping API error 404: {
+관찰,56.4,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스993,27830,0,0.0,0,0,0.0,278.3,0,0,사이즈반품,6,searchad:뉴발란스993,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,56.5,product_discovered,나이키,신발,searchad_related,나이키,신발,나이키슬리퍼,29390,0,0.0,0,0,0.0,293.9,0,0,사이즈반품,6,searchad:나이키슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+관찰,56.3,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스모자,9640,0,0.0,0,0,0.0,96.4,0,0,,0,searchad:아크테릭스모자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,56.1,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스부츠,24700,0,0.0,0,0,0.0,247.0,0,0,사이즈반품,6,searchad:스케쳐스부츠,"fallback_input_after_error:Shopping API error 404: {
+관찰,55.7,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스부츠,25420,0,0.0,0,0,0.0,254.2,0,0,사이즈반품,6,searchad:스케쳐스부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,55.8,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스슬리퍼,23700,0,0.0,0,0,0.0,237.0,0,0,사이즈반품,6,searchad:크록스슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+관찰,55.4,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키에어맥스,21780,0,0.0,0,0,0.0,217.8,0,0,사이즈반품,6,searchad:나이키에어맥스,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,55.6,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트골프공,14810,0,0.0,0,0,0.0,148.1,0,0,,0,searchad:타이틀리스트골프공,"fallback_input_after_error:Shopping API error 404: {
+관찰,55.1,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트골프공,13520,0,0.0,0,0,0.0,135.2,0,0,,0,searchad:타이틀리스트골프공,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,55.2,product_discovered,라코스테,가방/지갑,searchad_related,라코스테,가방/지갑,라코스테가방,9520,0,0.0,0,0,0.0,95.2,0,0,,0,searchad:라코스테가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,55.0,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키맨투맨,20260,0,0.0,0,0,0.0,202.6,0,0,사이즈반품,6,searchad:나이키맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,55.1,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키에어맥스,22950,0,0.0,0,0,0.0,229.5,0,0,사이즈반품,6,searchad:나이키에어맥스,"fallback_input_after_error:Shopping API error 404: {
+관찰,54.7,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스슬리퍼,20160,0,0.0,0,0,0.0,201.6,0,0,사이즈반품,6,searchad:크록스슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,54.8,product_discovered,나이키,패션의류/패션잡화,searchad_related,나이키,패션의류/패션잡화,나이키맨투맨,21900,0,0.0,0,0,0.0,219.0,0,0,사이즈반품,6,searchad:나이키맨투맨,"fallback_input_after_error:Shopping API error 404: {
+관찰,54.6,product_discovered,라코스테,가방/지갑,searchad_related,라코스테,가방/지갑,라코스테가방,8590,0,0.0,0,0,0.0,85.9,0,0,,0,searchad:라코스테가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,54.5,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라운동화,20910,0,0.0,0,0,0.0,209.1,0,0,사이즈반품,6,searchad:휠라운동화,"fallback_input_after_error:Shopping API error 404: {
+관찰,54.0,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라운동화,19840,0,0.0,0,0,0.0,198.4,0,0,사이즈반품,6,searchad:휠라운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,54.2,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤1130,20780,0,0.0,0,0,0.0,207.8,0,0,사이즈반품,6,searchad:아식스젤1130,"fallback_input_after_error:Shopping API error 404: {
+관찰,53.7,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤1130,18870,0,0.0,0,0,0.0,188.7,0,0,사이즈반품,6,searchad:아식스젤1130,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,53.2,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스574,19970,0,0.0,0,0,0.0,199.7,0,0,사이즈반품,6,searchad:뉴발란스574,"fallback_input_after_error:Shopping API error 404: {
+관찰,52.9,product_discovered,어그,신발,searchad_related,어그,신발,UGG어그부츠,18580,0,0.0,0,0,0.0,185.8,0,0,사이즈반품,6,searchad:UGG어그부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,52.9,product_discovered,어그,신발,searchad_related,어그,신발,UGG어그부츠,19820,0,0.0,0,0,0.0,198.2,0,0,사이즈반품,6,searchad:UGG어그부츠,"fallback_input_after_error:Shopping API error 404: {
+관찰,52.4,product_discovered,뉴발란스,신발,searchad_related,뉴발란스,신발,뉴발란스574,18570,0,0.0,0,0,0.0,185.7,0,0,사이즈반품,6,searchad:뉴발란스574,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,52.3,product_discovered,파타고니아,가방/지갑,searchad_related,파타고니아,가방/지갑,파타고니아백팩,7230,0,0.0,0,0,0.0,72.3,0,0,,0,searchad:파타고니아백팩,"fallback_input_after_error:Shopping API error 404: {
+관찰,52.0,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴숄더백,6970,0,0.0,0,0,0.0,69.7,0,0,,0,searchad:롱샴숄더백,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,52.0,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴숄더백,7110,0,0.0,0,0,0.0,71.1,0,0,,0,searchad:롱샴숄더백,"fallback_input_after_error:Shopping API error 404: {
+관찰,51.6,product_discovered,파타고니아,가방/지갑,searchad_related,파타고니아,가방/지갑,파타고니아백팩,6910,0,0.0,0,0,0.0,69.1,0,0,,0,searchad:파타고니아백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,51.9,product_discovered,라코스테,패션소품/의류,searchad_related,라코스테,패션소품/의류,라코스테가디건,17860,0,0.0,0,0,0.0,178.6,0,0,사이즈반품,6,searchad:라코스테가디건,"fallback_input_after_error:Shopping API error 404: {
+관찰,51.3,product_discovered,스노우피크,가방/지갑,searchad_related,스노우피크,가방/지갑,스노우피크가방,6560,0,0.0,0,0,0.0,65.6,0,0,,0,searchad:스노우피크가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,51.0,product_discovered,스노우피크,가방/지갑,searchad_related,스노우피크,가방/지갑,스노우피크가방,6800,0,0.0,0,0,0.0,68.0,0,0,,0,searchad:스노우피크가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,51.1,product_discovered,반스,신발,searchad_related,반스,신발,반스운동화,15640,0,0.0,0,0,0.0,156.4,0,0,사이즈반품,6,searchad:반스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,50.9,product_discovered,반스,신발,searchad_related,반스,신발,반스운동화,16910,0,0.0,0,0,0.0,169.1,0,0,사이즈반품,6,searchad:반스운동화,"fallback_input_after_error:Shopping API error 404: {
+관찰,50.9,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드목걸이,13990,0,0.0,0,0,0.0,139.9,0,0,고가정품,10,searchad:비비안웨스트우드목걸이,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,50.8,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드목걸이,14620,0,0.0,0,0,0.0,146.2,0,0,고가정품,10,searchad:비비안웨스트우드목걸이,"fallback_input_after_error:Shopping API error 404: {
+관찰,50.7,product_discovered,라코스테,패션소품/의류,searchad_related,라코스테,패션소품/의류,라코스테가디건,15530,0,0.0,0,0,0.0,155.3,0,0,사이즈반품,6,searchad:라코스테가디건,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,50.4,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드지갑,13800,0,0.0,0,0,0.0,138.0,0,0,고가정품,10,searchad:비비안웨스트우드지갑,"fallback_input_after_error:Shopping API error 404: {
+관찰,50.6,product_discovered,유니클로,가방/지갑,searchad_related,유니클로,가방/지갑,유니클로가방,6440,0,0.0,0,0,0.0,64.4,0,0,,0,searchad:유니클로가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,50.3,product_discovered,아레나,가방/지갑,searchad_related,아레나,가방/지갑,아레나수영가방,6390,0,0.0,0,0,0.0,63.9,0,0,,0,searchad:아레나수영가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,49.7,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴크로스백,5920,0,0.0,0,0,0.0,59.2,0,0,,0,searchad:롱샴크로스백,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,49.7,product_discovered,유니클로,가방/지갑,searchad_related,유니클로,가방/지갑,유니클로가방,5990,0,0.0,0,0,0.0,59.9,0,0,,0,searchad:유니클로가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,49.6,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드지갑,12830,0,0.0,0,0,0.0,128.3,0,0,고가정품,10,searchad:비비안웨스트우드지갑,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,49.4,product_discovered,롱샴,가방/지갑,searchad_related,롱샴,가방/지갑,롱샴크로스백,5600,0,0.0,0,0,0.0,56.0,0,0,,0,searchad:롱샴크로스백,"fallback_input_after_error:Shopping API error 404: {
+관찰,49.0,product_discovered,아레나,가방/지갑,searchad_related,아레나,가방/지갑,아레나수영가방,5480,0,0.0,0,0,0.0,54.8,0,0,,0,searchad:아레나수영가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,49.1,product_discovered,아디다스,패션잡화,searchad_related,아디다스,패션잡화,아디다스가젤볼드,9200,0,0.0,0,0,0.0,92.0,0,0,,0,searchad:아디다스가젤볼드,"fallback_input_after_error:Shopping API error 404: {
+관찰,48.6,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스체어,7870,0,0.0,0,0,0.0,78.7,0,0,,0,searchad:헬리녹스체어,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,48.7,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스체어,8920,0,0.0,0,0,0.0,89.2,0,0,,0,searchad:헬리녹스체어,"fallback_input_after_error:Shopping API error 404: {
+관찰,48.4,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스스니커즈,12900,0,0.0,0,0,0.0,129.0,0,0,사이즈반품,6,searchad:아디다스스니커즈,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,48.6,product_discovered,어그,신발,searchad_related,어그,신발,호주어그슬리퍼,13640,0,0.0,0,0,0.0,136.4,0,0,사이즈반품,6,searchad:호주어그슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+관찰,48.3,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드가디건,11390,0,0.0,0,0,0.0,113.9,0,0,고가정품,10,searchad:비비안웨스트우드가디건,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,48.0,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스스니커즈,13290,0,0.0,0,0,0.0,132.9,0,0,사이즈반품,6,searchad:아디다스스니커즈,"fallback_input_after_error:Shopping API error 404: {
+관찰,48.3,product_discovered,룰루레몬,주방/생활,searchad_related,룰루레몬,주방/생활,룰루레몬텀블러,4870,0,0.0,0,0,0.0,48.7,0,0,,0,searchad:룰루레몬텀블러,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.6,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스러닝화,12840,0,0.0,0,0,0.0,128.4,0,0,사이즈반품,6,searchad:아디다스러닝화,"fallback_input_after_error:Shopping API error 404: {
+관찰,48.1,product_discovered,아디다스,패션잡화,searchad_related,아디다스,패션잡화,아디다스가젤볼드,7750,0,0.0,0,0,0.0,77.5,0,0,,0,searchad:아디다스가젤볼드,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.5,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드가디건,12240,0,0.0,0,0,0.0,122.4,0,0,고가정품,10,searchad:비비안웨스트우드가디건,"fallback_input_after_error:Shopping API error 404: {
+관찰,47.7,product_discovered,노스페이스,신발,searchad_related,노스페이스,신발,노스페이스부츠,11670,0,0.0,0,0,0.0,116.7,0,0,사이즈반품,6,searchad:노스페이스부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.4,product_discovered,룰루레몬,주방/생활,searchad_related,룰루레몬,주방/생활,룰루레몬텀블러,4750,0,0.0,0,0,0.0,47.5,0,0,,0,searchad:룰루레몬텀블러,"fallback_input_after_error:Shopping API error 404: {
+관찰,47.4,product_discovered,어그,신발,searchad_related,어그,신발,호주어그슬리퍼,11470,0,0.0,0,0,0.0,114.7,0,0,사이즈반품,6,searchad:호주어그슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.3,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스신발,12800,0,0.0,0,0,0.0,128.0,0,0,사이즈반품,6,searchad:아디다스신발,"fallback_input_after_error:Shopping API error 404: {
+관찰,47.1,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스신발,11410,0,0.0,0,0,0.0,114.1,0,0,사이즈반품,6,searchad:아디다스신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.1,product_discovered,살로몬,가방/지갑,searchad_related,살로몬,가방/지갑,살로몬가방,4590,0,0.0,0,0,0.0,45.9,0,0,,0,searchad:살로몬가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,47.0,product_discovered,살로몬,가방/지갑,searchad_related,살로몬,가방/지갑,살로몬가방,4450,0,0.0,0,0,0.0,44.5,0,0,,0,searchad:살로몬가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,47.0,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스모자,12760,0,0.0,0,0,0.0,127.6,0,0,사이즈반품,6,searchad:노스페이스모자,"fallback_input_after_error:Shopping API error 404: {
+관찰,46.9,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드가방,9920,0,0.0,0,0,0.0,99.2,0,0,고가정품,10,searchad:비비안웨스트우드가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,46.9,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드가방,10460,0,0.0,0,0,0.0,104.6,0,0,고가정품,10,searchad:비비안웨스트우드가방,"fallback_input_after_error:Shopping API error 404: {
+관찰,46.7,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스맨티스26,4230,0,0.0,0,0,0.0,42.3,0,0,,0,searchad:아크테릭스맨티스26,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,46.9,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스장갑,7930,0,0.0,0,0,0.0,79.3,0,0,사이즈반품,6,searchad:노스페이스장갑,"fallback_input_after_error:Shopping API error 404: {
+관찰,46.6,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스장갑,7370,0,0.0,0,0,0.0,73.7,0,0,사이즈반품,6,searchad:노스페이스장갑,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,46.7,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스털슬리퍼,12480,0,0.0,0,0,0.0,124.8,0,0,사이즈반품,6,searchad:크록스털슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+관찰,46.4,product_discovered,아디다스,신발,searchad_related,아디다스,신발,아디다스러닝화,11220,0,0.0,0,0,0.0,112.2,0,0,사이즈반품,6,searchad:아디다스러닝화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,46.4,product_discovered,아크테릭스,가방/지갑,searchad_related,아크테릭스,가방/지갑,아크테릭스크로스백,4200,0,0.0,0,0,0.0,42.0,0,0,,0,searchad:아크테릭스크로스백,"fallback_input_after_error:Shopping API error 404: {
+관찰,46.1,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스모자,11210,0,0.0,0,0,0.0,112.1,0,0,사이즈반품,6,searchad:노스페이스모자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-관찰,46.3,product_discovered,노스페이스,신발,searchad_related,노스페이스,신발,노스페이스부츠,12450,0,0.0,0,0,0.0,124.5,0,0,사이즈반품,6,searchad:노스페이스부츠,"fallback_input_after_error:Shopping API error 404: {
+관찰,45.8,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스털슬리퍼,10570,0,0.0,0,0,0.0,105.7,0,0,사이즈반품,6,searchad:크록스털슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,45.0,product_discovered,컨버스,신발,searchad_related,컨버스,신발,컨버스운동화,10450,0,0.0,0,0,0.0,104.5,0,0,사이즈반품,6,searchad:컨버스운동화,"fallback_input_after_error:Shopping API error 404: {
+관찰,45.1,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤님버스,9680,0,0.0,0,0,0.0,96.8,0,0,사이즈반품,6,searchad:아식스젤님버스,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,44.7,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스러닝화,10180,0,0.0,0,0,0.0,101.8,0,0,사이즈반품,6,searchad:아식스러닝화,"fallback_input_after_error:Shopping API error 404: {
+보류,44.5,product_discovered,살로몬,등산화,searchad_related,살로몬,등산화,살로몬등산화,6080,0,0.0,0,0,0.0,60.8,0,0,,0,searchad:살로몬등산화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,44.5,product_discovered,살로몬,등산화,searchad_related,살로몬,등산화,살로몬등산화,6150,0,0.0,0,0,0.0,61.5,0,0,,0,searchad:살로몬등산화,"fallback_input_after_error:Shopping API error 404: {
+보류,44.4,product_discovered,컨버스,신발,searchad_related,컨버스,신발,컨버스운동화,9210,0,0.0,0,0,0.0,92.1,0,0,사이즈반품,6,searchad:컨버스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,44.4,product_discovered,라코스테,신발,searchad_related,라코스테,신발,라코스테신발,9950,0,0.0,0,0,0.0,99.5,0,0,사이즈반품,6,searchad:라코스테신발,"fallback_input_after_error:Shopping API error 404: {
+보류,44.1,product_discovered,라코스테,신발,searchad_related,라코스테,신발,라코스테신발,9060,0,0.0,0,0,0.0,90.6,0,0,사이즈반품,6,searchad:라코스테신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,44.1,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스젤님버스,9800,0,0.0,0,0,0.0,98.0,0,0,사이즈반품,6,searchad:아식스젤님버스,"fallback_input_after_error:Shopping API error 404: {
+보류,43.8,product_discovered,아식스라이프워커,신발,searchad_related,아식스,신발,아식스러닝화,8890,0,0.0,0,0,0.0,88.9,0,0,사이즈반품,6,searchad:아식스러닝화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,43.5,product_discovered,파타고니아,가방/지갑,searchad_related,파타고니아,가방/지갑,파타고니아가방,2950,0,0.0,0,0,0.0,29.5,0,0,,0,searchad:파타고니아가방,"fallback_input_after_error:Shopping API error 404: {
+보류,43.4,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬신발,8850,0,0.0,0,0,0.0,88.5,0,0,사이즈반품,6,searchad:살로몬신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,43.4,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스바지,9360,0,0.0,0,0,0.0,93.6,0,0,사이즈반품,6,searchad:노스페이스바지,"fallback_input_after_error:Shopping API error 404: {
+보류,43.3,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드시계,7420,0,0.0,0,0,0.0,74.2,0,0,고가정품,10,searchad:비비안웨스트우드시계,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,42.4,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬신발,8680,0,0.0,0,0,0.0,86.8,0,0,사이즈반품,6,searchad:살로몬신발,"fallback_input_after_error:Shopping API error 404: {
+보류,43.0,product_discovered,파타고니아,가방/지갑,searchad_related,파타고니아,가방/지갑,파타고니아가방,2870,0,0.0,0,0,0.0,28.7,0,0,,0,searchad:파타고니아가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,42.2,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스캠핑의자,4880,0,0.0,0,0,0.0,48.8,0,0,,0,searchad:헬리녹스캠핑의자,"fallback_input_after_error:Shopping API error 404: {
+보류,42.7,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라책가방,4920,0,0.0,0,0,0.0,49.2,0,0,사이즈반품,6,searchad:휠라책가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,42.1,product_discovered,라코스테,패션의류,searchad_related,라코스테,패션의류,라코스테맨투맨,8550,0,0.0,0,0,0.0,85.5,0,0,사이즈반품,6,searchad:라코스테맨투맨,"fallback_input_after_error:Shopping API error 404: {
+보류,42.6,product_discovered,노스페이스,패션소품/의류,searchad_related,노스페이스,패션소품/의류,노스페이스바지,7870,0,0.0,0,0,0.0,78.7,0,0,사이즈반품,6,searchad:노스페이스바지,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,42.0,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라책가방,5180,0,0.0,0,0,0.0,51.8,0,0,사이즈반품,6,searchad:휠라책가방,"fallback_input_after_error:Shopping API error 404: {
+보류,41.5,product_discovered,라코스테,패션의류,searchad_related,라코스테,패션의류,라코스테맨투맨,7400,0,0.0,0,0,0.0,74.0,0,0,사이즈반품,6,searchad:라코스테맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,41.8,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁슬리퍼,7990,0,0.0,0,0,0.0,79.9,0,0,사이즈반품,6,searchad:버켄스탁슬리퍼,"fallback_input_after_error:Shopping API error 404: {
+보류,40.8,product_discovered,살로몬,패션소품/의류,searchad_related,살로몬,패션소품/의류,살로몬모자,7140,0,0.0,0,0,0.0,71.4,0,0,사이즈반품,6,searchad:살로몬모자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,41.3,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드시계,6820,0,0.0,0,0,0.0,68.2,0,0,고가정품,10,searchad:비비안웨스트우드시계,"fallback_input_after_error:Shopping API error 404: {
+보류,40.8,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스캠핑의자,3950,0,0.0,0,0,0.0,39.5,0,0,,0,searchad:헬리녹스캠핑의자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,41.2,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스체어원,4510,0,0.0,0,0,0.0,45.1,0,0,,0,searchad:헬리녹스체어원,"fallback_input_after_error:Shopping API error 404: {
+보류,40.3,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드머플러,6130,0,0.0,0,0,0.0,61.3,0,0,고가정품,10,searchad:비비안웨스트우드머플러,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,41.1,product_discovered,살로몬,패션소품/의류,searchad_related,살로몬,패션소품/의류,살로몬모자,7890,0,0.0,0,0,0.0,78.9,0,0,사이즈반품,6,searchad:살로몬모자,"fallback_input_after_error:Shopping API error 404: {
+보류,39.8,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스체어원,3750,0,0.0,0,0,0.0,37.5,0,0,,0,searchad:헬리녹스체어원,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,40.7,product_discovered,비비안웨스트우드,가방/지갑,searchad_related,비비안웨스트우드,가방/지갑,비비안웨스트우드머플러,6500,0,0.0,0,0,0.0,65.0,0,0,고가정품,10,searchad:비비안웨스트우드머플러,"fallback_input_after_error:Shopping API error 404: {
+보류,39.5,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁슬리퍼,6500,0,0.0,0,0,0.0,65.0,0,0,사이즈반품,6,searchad:버켄스탁슬리퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,40.1,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스키즈운동화,6910,0,0.0,0,0,0.0,69.1,0,0,사이즈반품,6,searchad:스케쳐스키즈운동화,"fallback_input_after_error:Shopping API error 404: {
+보류,39.1,product_discovered,언더아머,가방/지갑,searchad_related,언더아머,가방/지갑,언더아머백팩,2060,0,0.0,0,0,0.0,20.6,0,0,,0,searchad:언더아머백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,39.3,product_discovered,컨버스,패션잡화,searchad_related,컨버스,패션잡화,컨버스척70,3550,0,0.0,0,0,0.0,35.5,0,0,,0,searchad:컨버스척70,"fallback_input_after_error:Shopping API error 404: {
+보류,39.0,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오머플러,3660,0,0.0,0,0,0.0,36.6,0,0,사이즈반품,6,searchad:아크네스튜디오머플러,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,39.1,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오머플러,3650,0,0.0,0,0,0.0,36.5,0,0,사이즈반품,6,searchad:아크네스튜디오머플러,"fallback_input_after_error:Shopping API error 404: {
+보류,38.5,product_discovered,컨버스,패션잡화,searchad_related,컨버스,패션잡화,컨버스척70,3290,0,0.0,0,0,0.0,32.9,0,0,,0,searchad:컨버스척70,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,38.9,product_discovered,언더아머,가방/지갑,searchad_related,언더아머,가방/지갑,언더아머백팩,2150,0,0.0,0,0,0.0,21.5,0,0,,0,searchad:언더아머백팩,"fallback_input_after_error:Shopping API error 404: {
+보류,37.8,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스키즈운동화,5900,0,0.0,0,0,0.0,59.0,0,0,사이즈반품,6,searchad:스케쳐스키즈운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,37.6,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스캠핑테이블,2940,0,0.0,0,0,0.0,29.4,0,0,,0,searchad:헬리녹스캠핑테이블,"fallback_input_after_error:Shopping API error 404: {
+보류,37.7,product_discovered,찰스앤키스,가방/지갑,searchad_related,찰스앤키스,가방/지갑,찰스앤키스지갑,1890,0,0.0,0,0,0.0,18.9,0,0,,0,searchad:찰스앤키스지갑,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,37.6,product_discovered,찰스앤키스,가방/지갑,searchad_related,찰스앤키스,가방/지갑,찰스앤키스지갑,1830,0,0.0,0,0,0.0,18.3,0,0,,0,searchad:찰스앤키스지갑,"fallback_input_after_error:Shopping API error 404: {
+보류,36.3,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아모자,4850,0,0.0,0,0,0.0,48.5,0,0,사이즈반품,6,searchad:파타고니아모자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,37.5,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스겨울운동화,5360,0,0.0,0,0,0.0,53.6,0,0,사이즈반품,6,searchad:스케쳐스겨울운동화,"fallback_input_after_error:Shopping API error 404: {
+보류,36.3,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스겨울운동화,4850,0,0.0,0,0,0.0,48.5,0,0,사이즈반품,6,searchad:스케쳐스겨울운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,37.2,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아모자,5240,0,0.0,0,0,0.0,52.4,0,0,사이즈반품,6,searchad:파타고니아모자,"fallback_input_after_error:Shopping API error 404: {
+보류,36.2,product_discovered,스노우피크,스포츠/레저,searchad_related,스노우피크,스포츠/레저,스노우피크맨투맨,2360,0,0.0,0,0,0.0,23.6,0,0,,0,searchad:스노우피크맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,36.9,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드집업,5220,0,0.0,0,0,0.0,52.2,0,0,사이즈반품,6,searchad:슈프림후드집업,"fallback_input_after_error:Shopping API error 404: {
+보류,35.8,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드집업,4830,0,0.0,0,0,0.0,48.3,0,0,사이즈반품,6,searchad:슈프림후드집업,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,36.0,product_discovered,스노우피크,스포츠/레저,searchad_related,스노우피크,스포츠/레저,스노우피크맨투맨,2500,0,0.0,0,0,0.0,25.0,0,0,,0,searchad:스노우피크맨투맨,"fallback_input_after_error:Shopping API error 404: {
+보류,34.9,product_discovered,크록스,패션잡화,searchad_related,크록스,패션잡화,크록스클래식클로그,2210,0,0.0,0,0,0.0,22.1,0,0,,0,searchad:크록스클래식클로그,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,34.9,product_discovered,크록스,패션잡화,searchad_related,크록스,패션잡화,크록스클래식클로그,2290,0,0.0,0,0,0.0,22.9,0,0,,0,searchad:크록스클래식클로그,"fallback_input_after_error:Shopping API error 404: {
+보류,34.3,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스여성운동화,3810,0,0.0,0,0,0.0,38.1,0,0,사이즈반품,6,searchad:스케쳐스여성운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,34.6,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머바지,4050,0,0.0,0,0,0.0,40.5,0,0,사이즈반품,6,searchad:언더아머바지,"fallback_input_after_error:Shopping API error 404: {
+보류,34.3,product_discovered,라코스테,패션소품/의류,searchad_related,라코스테,패션소품/의류,라코스테양말,3810,0,0.0,0,0,0.0,38.1,0,0,사이즈반품,6,searchad:라코스테양말,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,34.3,product_discovered,스케쳐스,신발,searchad_related,스케쳐스,신발,스케쳐스여성운동화,4020,0,0.0,0,0,0.0,40.2,0,0,사이즈반품,6,searchad:스케쳐스여성운동화,"fallback_input_after_error:Shopping API error 404: {
+보류,34.3,product_discovered,언더아머,가방/지갑,searchad_related,언더아머,가방/지갑,언더아머가방,1450,0,0.0,0,0,0.0,14.5,0,0,,0,searchad:언더아머가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,34.2,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스의자,2260,0,0.0,0,0,0.0,22.6,0,0,,0,searchad:헬리녹스의자,"fallback_input_after_error:Shopping API error 404: {
+보류,34.2,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스캠핑테이블,2080,0,0.0,0,0,0.0,20.8,0,0,,0,searchad:헬리녹스캠핑테이블,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,34.0,product_discovered,언더아머,가방/지갑,searchad_related,언더아머,가방/지갑,언더아머가방,1480,0,0.0,0,0,0.0,14.8,0,0,,0,searchad:언더아머가방,"fallback_input_after_error:Shopping API error 404: {
+보류,33.9,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스의자,2070,0,0.0,0,0,0.0,20.7,0,0,,0,searchad:헬리녹스의자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,33.9,product_discovered,반스,신발,searchad_related,반스,신발,반스로퍼,3690,0,0.0,0,0,0.0,36.9,0,0,사이즈반품,6,searchad:반스로퍼,"fallback_input_after_error:Shopping API error 404: {
+보류,33.3,product_discovered,COS,가방/지갑,searchad_related,COS,가방/지갑,COS머플러,1390,0,0.0,0,0,0.0,13.9,0,0,,0,searchad:COS머플러,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,33.4,product_discovered,COS,가방/지갑,searchad_related,COS,가방/지갑,COS머플러,1450,0,0.0,0,0,0.0,14.5,0,0,,0,searchad:COS머플러,"fallback_input_after_error:Shopping API error 404: {
+보류,33.2,product_discovered,반스,신발,searchad_related,반스,신발,반스로퍼,3650,0,0.0,0,0,0.0,36.5,0,0,사이즈반품,6,searchad:반스로퍼,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,33.0,product_discovered,라코스테,패션소품/의류,searchad_related,라코스테,패션소품/의류,라코스테양말,3530,0,0.0,0,0,0.0,35.3,0,0,사이즈반품,6,searchad:라코스테양말,"fallback_input_after_error:Shopping API error 404: {
+보류,32.9,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머바지,3610,0,0.0,0,0,0.0,36.1,0,0,사이즈반품,6,searchad:언더아머바지,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,32.9,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크테이블,1950,0,0.0,0,0,0.0,19.5,0,0,,0,searchad:스노우피크테이블,"fallback_input_after_error:Shopping API error 404: {
+보류,32.2,product_discovered,반스,신발,searchad_related,반스,신발,반스하프캡,3180,0,0.0,0,0,0.0,31.8,0,0,사이즈반품,6,searchad:반스하프캡,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,32.9,product_discovered,헬리녹스,캠핑/아웃도어소품,searchad_related,헬리녹스,캠핑/아웃도어소품,헬리녹스테이블,1950,0,0.0,0,0,0.0,19.5,0,0,,0,searchad:헬리녹스테이블,"fallback_input_after_error:Shopping API error 404: {
+보류,31.9,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드티,2940,0,0.0,0,0,0.0,29.4,0,0,사이즈반품,6,searchad:슈프림후드티,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,32.6,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁샌들,3300,0,0.0,0,0,0.0,33.0,0,0,사이즈반품,6,searchad:버켄스탁샌들,"fallback_input_after_error:Shopping API error 404: {
+보류,31.8,product_discovered,아크네스튜디오,가방/지갑,searchad_related,아크네스튜디오,가방/지갑,아크네스튜디오가방,1300,0,0.0,0,0,0.0,13.0,0,0,,0,searchad:아크네스튜디오가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,32.3,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드티,2980,0,0.0,0,0,0.0,29.8,0,0,사이즈반품,6,searchad:슈프림후드티,"fallback_input_after_error:Shopping API error 404: {
+보류,31.2,product_discovered,캉골,패션소품/의류,searchad_related,캉골,패션소품/의류,캉골모자,2840,0,0.0,0,0,0.0,28.4,0,0,사이즈반품,6,searchad:캉골모자,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,31.4,product_discovered,아크네스튜디오,가방/지갑,searchad_related,아크네스튜디오,가방/지갑,아크네스튜디오가방,1190,0,0.0,0,0,0.0,11.9,0,0,,0,searchad:아크네스튜디오가방,"fallback_input_after_error:Shopping API error 404: {
+보류,31.2,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크테이블,1740,0,0.0,0,0,0.0,17.4,0,0,,0,searchad:스노우피크테이블,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,31.3,product_discovered,캉골,패션소품/의류,searchad_related,캉골,패션소품/의류,캉골모자,2910,0,0.0,0,0,0.0,29.1,0,0,사이즈반품,6,searchad:캉골모자,"fallback_input_after_error:Shopping API error 404: {
+보류,31.1,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라가방,1760,0,0.0,0,0,0.0,17.6,0,0,사이즈반품,6,searchad:휠라가방,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,31.0,product_discovered,스노우피크,패션소품/의류,searchad_related,스노우피크,패션소품/의류,스노우피크바지,2900,0,0.0,0,0,0.0,29.0,0,0,사이즈반품,6,searchad:스노우피크바지,"fallback_input_after_error:Shopping API error 404: {
+보류,30.9,product_discovered,스노우피크,패션소품/의류,searchad_related,스노우피크,패션소품/의류,스노우피크바지,2630,0,0.0,0,0,0.0,26.3,0,0,사이즈반품,6,searchad:스노우피크바지,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,30.7,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아맨투맨,2690,0,0.0,0,0,0.0,26.9,0,0,사이즈반품,6,searchad:파타고니아맨투맨,"fallback_input_after_error:Shopping API error 404: {
+보류,30.9,product_discovered,헬리녹스,우산/양산,searchad_related,헬리녹스,우산/양산,헬리녹스우산,1700,0,0.0,0,0,0.0,17.0,0,0,,0,searchad:헬리녹스우산,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,30.5,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크FD체어,1740,0,0.0,0,0,0.0,17.4,0,0,,0,searchad:스노우피크FD체어,"fallback_input_after_error:Shopping API error 404: {
+보류,30.5,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아맨투맨,2450,0,0.0,0,0,0.0,24.5,0,0,사이즈반품,6,searchad:파타고니아맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,30.3,product_discovered,반스,신발,searchad_related,반스,신발,반스하프캡,2640,0,0.0,0,0,0.0,26.4,0,0,사이즈반품,6,searchad:반스하프캡,"fallback_input_after_error:Shopping API error 404: {
+보류,30.1,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크FD체어,1640,0,0.0,0,0,0.0,16.4,0,0,,0,searchad:스노우피크FD체어,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,29.8,product_discovered,컨버스,가방/지갑,searchad_related,컨버스,가방/지갑,컨버스백팩,1080,0,0.0,0,0,0.0,10.8,0,0,,0,searchad:컨버스백팩,"fallback_input_after_error:Shopping API error 404: {
+보류,29.9,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁샌들,2330,0,0.0,0,0,0.0,23.3,0,0,사이즈반품,6,searchad:버켄스탁샌들,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,29.7,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스부츠,2350,0,0.0,0,0,0.0,23.5,0,0,사이즈반품,6,searchad:크록스부츠,"fallback_input_after_error:Shopping API error 404: {
+보류,29.5,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스부츠,2320,0,0.0,0,0,0.0,23.2,0,0,사이즈반품,6,searchad:크록스부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,29.5,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라가방,1570,0,0.0,0,0,0.0,15.7,0,0,사이즈반품,6,searchad:휠라가방,"fallback_input_after_error:Shopping API error 404: {
+보류,29.2,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라신발,2280,0,0.0,0,0,0.0,22.8,0,0,사이즈반품,6,searchad:휠라신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,29.5,product_discovered,캉골,패션잡화,searchad_related,캉골,패션잡화,캉골맨투맨,1540,0,0.0,0,0,0.0,15.4,0,0,,0,searchad:캉골맨투맨,"fallback_input_after_error:Shopping API error 404: {
+보류,29.1,product_discovered,컨버스,가방/지갑,searchad_related,컨버스,가방/지갑,컨버스백팩,1080,0,0.0,0,0,0.0,10.8,0,0,,0,searchad:컨버스백팩,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,29.4,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라신발,2300,0,0.0,0,0,0.0,23.0,0,0,사이즈반품,6,searchad:휠라신발,"fallback_input_after_error:Shopping API error 404: {
+보류,28.6,product_discovered,라코스테,신발,searchad_related,라코스테,신발,라코스테스니커즈,2130,0,0.0,0,0,0.0,21.3,0,0,사이즈반품,6,searchad:라코스테스니커즈,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,28.9,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁보스턴시어링,2290,0,0.0,0,0,0.0,22.9,0,0,사이즈반품,6,searchad:버켄스탁보스턴시어링,"fallback_input_after_error:Shopping API error 404: {
+보류,27.8,product_discovered,캉골,패션잡화,searchad_related,캉골,패션잡화,캉골맨투맨,1390,0,0.0,0,0,0.0,13.9,0,0,,0,searchad:캉골맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,28.2,product_discovered,라코스테,패션의류,searchad_related,라코스테,패션의류,라코스테자켓,2260,0,0.0,0,0,0.0,22.6,0,0,사이즈반품,6,searchad:라코스테자켓,"fallback_input_after_error:Shopping API error 404: {
+보류,27.2,product_discovered,버켄스탁보스턴,신발,searchad_related,버켄스탁,신발,버켄스탁보스턴시어링,1990,0,0.0,0,0,0.0,19.9,0,0,사이즈반품,6,searchad:버켄스탁보스턴시어링,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,28.2,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크원액션테이블,1460,0,0.0,0,0,0.0,14.6,0,0,,0,searchad:스노우피크원액션테이블,"fallback_input_after_error:Shopping API error 404: {
+보류,26.9,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬고어텍스운동화,1970,0,0.0,0,0,0.0,19.7,0,0,사이즈반품,6,searchad:살로몬고어텍스운동화,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,27.7,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머후드티,2250,0,0.0,0,0,0.0,22.5,0,0,사이즈반품,6,searchad:언더아머후드티,"fallback_input_after_error:Shopping API error 404: {
+보류,26.6,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머후드티,1920,0,0.0,0,0,0.0,19.2,0,0,사이즈반품,6,searchad:언더아머후드티,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,26.4,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라부츠,1850,0,0.0,0,0,0.0,18.5,0,0,사이즈반품,6,searchad:휠라부츠,"fallback_input_after_error:Shopping API error 404: {
+보류,25.9,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라부츠,1800,0,0.0,0,0,0.0,18.0,0,0,사이즈반품,6,searchad:휠라부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,25.8,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오비니,1790,0,0.0,0,0,0.0,17.9,0,0,사이즈반품,6,searchad:아크네스튜디오비니,"fallback_input_after_error:Shopping API error 404: {
+보류,25.8,product_discovered,스노우피크,캠핑/아웃도어소품,searchad_related,스노우피크,캠핑/아웃도어소품,스노우피크원액션테이블,1260,0,0.0,0,0,0.0,12.6,0,0,,0,searchad:스노우피크원액션테이블,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,25.4,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아자켓,1780,0,0.0,0,0,0.0,17.8,0,0,사이즈반품,6,searchad:파타고니아자켓,"fallback_input_after_error:Shopping API error 404: {
+보류,24.6,product_discovered,찰스앤키스,신발,searchad_related,찰스앤키스,신발,찰스앤키스부츠,1670,0,0.0,0,0,0.0,16.7,0,0,사이즈반품,6,searchad:찰스앤키스부츠,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,25.2,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트T100,1130,0,0.0,0,0,0.0,11.3,0,0,,0,searchad:타이틀리스트T100,"fallback_input_after_error:Shopping API error 404: {
+보류,24.3,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트T100,1110,0,0.0,0,0,0.0,11.1,0,0,,0,searchad:타이틀리스트T100,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,25.1,product_discovered,살로몬,신발,searchad_related,살로몬,신발,살로몬고어텍스운동화,1770,0,0.0,0,0,0.0,17.7,0,0,사이즈반품,6,searchad:살로몬고어텍스운동화,"fallback_input_after_error:Shopping API error 404: {
+보류,24.1,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아자켓,1640,0,0.0,0,0,0.0,16.4,0,0,사이즈반품,6,searchad:파타고니아자켓,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,24.8,product_discovered,찰스앤키스,신발,searchad_related,찰스앤키스,신발,찰스앤키스부츠,1750,0,0.0,0,0,0.0,17.5,0,0,사이즈반품,6,searchad:찰스앤키스부츠,"fallback_input_after_error:Shopping API error 404: {
+보류,24.0,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트골프공PROV1,1100,0,0.0,0,0,0.0,11.0,0,0,,0,searchad:타이틀리스트골프공PROV1,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,24.6,product_discovered,타이틀리스트,골프,searchad_related,타이틀리스트,골프,타이틀리스트골프공PROV1,1110,0,0.0,0,0,0.0,11.1,0,0,,0,searchad:타이틀리스트골프공PROV1,"fallback_input_after_error:Shopping API error 404: {
+보류,23.6,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스신발,1510,0,0.0,0,0,0.0,15.1,0,0,사이즈반품,6,searchad:크록스신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,24.0,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스샌들,1570,0,0.0,0,0,0.0,15.7,0,0,사이즈반품,6,searchad:크록스샌들,"fallback_input_after_error:Shopping API error 404: {
+보류,23.3,product_discovered,반스,신발,searchad_related,반스,신발,반스올드스쿨블랙,1500,0,0.0,0,0,0.0,15.0,0,0,사이즈반품,6,searchad:반스올드스쿨블랙,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,23.3,product_discovered,컨버스,패션잡화,searchad_related,컨버스,패션잡화,컨버스척테일러70,1010,0,0.0,0,0,0.0,10.1,0,0,,0,searchad:컨버스척테일러70,"fallback_input_after_error:Shopping API error 404: {
+보류,22.8,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스샌들,1450,0,0.0,0,0,0.0,14.5,0,0,사이즈반품,6,searchad:크록스샌들,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,23.2,product_discovered,반스,신발,searchad_related,반스,신발,반스올드스쿨블랙,1530,0,0.0,0,0,0.0,15.3,0,0,사이즈반품,6,searchad:반스올드스쿨블랙,"fallback_input_after_error:Shopping API error 404: {
+보류,22.3,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아바지,1400,0,0.0,0,0,0.0,14.0,0,0,사이즈반품,6,searchad:파타고니아바지,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,22.8,product_discovered,파타고니아,패션소품/의류,searchad_related,파타고니아,패션소품/의류,파타고니아후드티,1500,0,0.0,0,0,0.0,15.0,0,0,사이즈반품,6,searchad:파타고니아후드티,"fallback_input_after_error:Shopping API error 404: {
+보류,21.3,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오비니,1360,0,0.0,0,0,0.0,13.6,0,0,사이즈반품,6,searchad:아크네스튜디오비니,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,21.4,product_discovered,크록스,신발,searchad_related,크록스,신발,크록스신발,1440,0,0.0,0,0,0.0,14.4,0,0,사이즈반품,6,searchad:크록스신발,"fallback_input_after_error:Shopping API error 404: {
+보류,20.9,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오가디건,1350,0,0.0,0,0,0.0,13.5,0,0,사이즈반품,6,searchad:아크네스튜디오가디건,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,21.4,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머양말,1440,0,0.0,0,0,0.0,14.4,0,0,사이즈반품,6,searchad:언더아머양말,"fallback_input_after_error:Shopping API error 404: {
+보류,20.6,product_discovered,언더아머,패션소품/의류,searchad_related,언더아머,패션소품/의류,언더아머양말,1320,0,0.0,0,0,0.0,13.2,0,0,사이즈반품,6,searchad:언더아머양말,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,20.9,product_discovered,유니클로,패션의류,searchad_related,유니클로,패션의류,유니클로선글라스,1320,0,0.0,0,0,0.0,13.2,0,0,사이즈반품,6,searchad:유니클로선글라스,"fallback_input_after_error:Shopping API error 404: {
+보류,19.8,product_discovered,유니클로,패션의류,searchad_related,유니클로,패션의류,유니클로선글라스,1260,0,0.0,0,0,0.0,12.6,0,0,사이즈반품,6,searchad:유니클로선글라스,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,20.6,product_discovered,언더아머,패션의류/패션잡화,searchad_related,언더아머,패션의류/패션잡화,언더아머트레이닝세트,1310,0,0.0,0,0,0.0,13.1,0,0,사이즈반품,6,searchad:언더아머트레이닝세트,"fallback_input_after_error:Shopping API error 404: {
+보류,19.3,product_discovered,반스,신발,searchad_related,반스,신발,반스어센틱블랙,1170,0,0.0,0,0,0.0,11.7,0,0,사이즈반품,6,searchad:반스어센틱블랙,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,20.2,product_discovered,반스,신발,searchad_related,반스,신발,반스신발,1200,0,0.0,0,0,0.0,12.0,0,0,사이즈반품,6,searchad:반스신발,"fallback_input_after_error:Shopping API error 404: {
+보류,19.0,product_discovered,반스,신발,searchad_related,반스,신발,반스신발,1150,0,0.0,0,0,0.0,11.5,0,0,사이즈반품,6,searchad:반스신발,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,19.6,product_discovered,아크네스튜디오,패션소품/의류,searchad_related,아크네스튜디오,패션소품/의류,아크네스튜디오가디건,1180,0,0.0,0,0,0.0,11.8,0,0,사이즈반품,6,searchad:아크네스튜디오가디건,"fallback_input_after_error:Shopping API error 404: {
+보류,18.6,product_discovered,언더아머,패션의류/패션잡화,searchad_related,언더아머,패션의류/패션잡화,언더아머트레이닝세트,1130,0,0.0,0,0,0.0,11.3,0,0,사이즈반품,6,searchad:언더아머트레이닝세트,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,18.9,product_discovered,반스,신발,searchad_related,반스,신발,반스어센틱블랙,1120,0,0.0,0,0,0.0,11.2,0,0,사이즈반품,6,searchad:반스어센틱블랙,"fallback_input_after_error:Shopping API error 404: {
+보류,17.3,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드,1030,0,0.0,0,0,0.0,10.3,0,0,사이즈반품,6,searchad:슈프림후드,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
-보류,17.9,product_discovered,아크네스튜디오,패션의류,searchad_related,아크네스튜디오,패션의류,아크네스튜디오맨투맨,1050,0,0.0,0,0,0.0,10.5,0,0,사이즈반품,6,searchad:아크네스튜디오맨투맨,"fallback_input_after_error:Shopping API error 404: {
-        ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
-      ",,
-보류,17.6,product_discovered,슈프림,패션소품/의류,searchad_related,슈프림,패션소품/의류,슈프림후드,1040,0,0.0,0,0,0.0,10.4,0,0,사이즈반품,6,searchad:슈프림후드,"fallback_input_after_error:Shopping API error 404: {
-        ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
-      ",,
-보류,17.0,product_discovered,휠라인터런,신발,searchad_related,휠라,신발,휠라에샤페블랙,1000,0,0.0,0,0,0.0,10.0,0,0,사이즈반품,6,searchad:휠라에샤페블랙,"fallback_input_after_error:Shopping API error 404: {
+보류,17.0,product_discovered,아크네스튜디오,패션의류,searchad_related,아크네스튜디오,패션의류,아크네스튜디오맨투맨,1000,0,0.0,0,0,0.0,10.0,0,0,사이즈반품,6,searchad:아크네스튜디오맨투맨,"fallback_input_after_error:Shopping API error 404: {
         ""errorMessage"": ""Invalid search api (존재하지 않는 검색 api 입니다.)"",
       ",,
